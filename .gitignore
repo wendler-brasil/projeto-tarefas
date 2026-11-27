@@ -1,0 +1,13 @@
+# Arquivos de configuração com credenciais
+/config/database.php
+
+# Dependências
+/vendor/
+
+# Arquivos temporários
+*.log
+
+# Configurações locais
+.env
+.env.*
+!.env.example
